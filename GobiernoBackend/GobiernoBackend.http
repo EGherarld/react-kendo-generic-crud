@@ -1,0 +1,6 @@
+@GobiernoBackend_HostAddress = http://localhost:5038
+
+GET {{GobiernoBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
